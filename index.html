@@ -109,10 +109,9 @@ body{font-family:'Lato',sans-serif;background:var(--cr);color:var(--ch);min-heig
 #cert-box{position:relative;border-radius:8px;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,.18)}
 #cert-box img#cert-bg{width:100%;display:block}
 .co{position:absolute;text-align:center;left:0;width:100%;pointer-events:none}
-#co-name{top:50.5%;font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(13px,2.3vw,24px);color:#1a1a1a}
-#co-company{top:58%;font-family:'Lato',sans-serif;font-size:clamp(10px,1.5vw,16px);color:#555}
-#co-score{top:65%;font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(9px,1.3vw,14px);color:#E8650A}
-#co-date{top:86.5%;font-family:'Lato',sans-serif;font-size:clamp(8px,1.1vw,13px);color:#333;width:22%;left:11.5%}
+#co-name{top:36%;font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(13px,2.3vw,24px);color:#1a1a1a}
+#co-company{top:75%;font-family:'Lato',sans-serif;font-size:clamp(10px,1.5vw,16px);color:#555}
+#co-score{top:68%;font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(9px,1.3vw,14px);color:#E8650A}
 
 /* MODAL */
 .mo{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:200;align-items:center;justify-content:center;padding:1rem}
@@ -277,7 +276,6 @@ table tbody td{padding:9px 13px;color:var(--ch)}
     <div class="co" id="co-name"></div>
     <div class="co" id="co-company"></div>
     <div class="co" id="co-score"></div>
-    <div class="co" id="co-date"></div>
   </div>
   <div style="text-align:center;margin-top:1.25rem;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
     <button class="btn-p" onclick="dlCert()" style="width:auto;padding:11px 26px">⬇ Descargar Certificado PDF</button>
@@ -649,7 +647,6 @@ function showCert(){
   document.getElementById('co-name').textContent=user.name;
   document.getElementById('co-company').textContent=user.company+' — '+user.type;
   document.getElementById('co-score').textContent='Puntaje obtenido: '+score+' / 100 puntos';
-  document.getElementById('co-date').textContent=user.date;
   showCertWrap();
 }
 
